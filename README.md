@@ -25,3 +25,4 @@
 - เว็บและฐานข้อมูล: PHP, MySQL
 - AI ตรวจจับเครื่องมือ: YOLO
 - API: Python, FastAPI
+ดีคับ
