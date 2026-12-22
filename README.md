@@ -26,4 +26,9 @@
 - AI ตรวจจับเครื่องมือ: YOLO
 - API: Python, FastAPI
 
-หนวด
+## เอกสาร
+
+- [ระบบทำงานยังไง](docs/workflow.md)
+- [เมื่อเกิดปัญหา ทำยังไง](docs/problem-handling.md)
+- [ฐานข้อมูล](docs/database.md)
+- [แผนงาน 10 ขั้นตอน](docs/plan.md)
